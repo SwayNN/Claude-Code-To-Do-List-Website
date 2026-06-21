@@ -850,7 +850,14 @@
     @media (max-width: 720px) {
       .app { grid-template-columns: 1fr; }
       .cal-panel { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.07); }
-      .upcoming-panel { width: calc(100vw - 48px); right: 24px; }
+      .upcoming-panel {
+        position: relative;
+        bottom: auto;
+        right: auto;
+        width: 100%;
+        max-width: 100%;
+        border-radius: 16px;
+      }
     }
   </style>
 </head>
